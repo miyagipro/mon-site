@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, sans-serif; /* typo corrigée : "font-family" */
+    background: #f0f0f0;           /* typo corrigée : "background" */
+    text-align: center;
+    padding: 50px;
+}
+
+h1 {
+    color: #333; /* gris foncé pour ton titre */
+}
+
+button {
+    padding: 10px 20px; 
+    border: none;
+    background: #007BFF;  /* typo corrigée : "background" */
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #0056b3; /* typo corrigée : "background" */
+}
